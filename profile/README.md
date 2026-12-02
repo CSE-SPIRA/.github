@@ -4,7 +4,9 @@
 
 > 26-2 Hanyang University · Software Engineering & AI and Applications Project
 
-<!-- TODO: hero image -->
+<p align="center">
+  <img src="./assets/hero.png" alt="SPIRA" width="100%">
+</p>
 
 <br/>
 
