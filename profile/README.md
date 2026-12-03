@@ -45,7 +45,7 @@ An order can point to a gathering, a trip, a new pet, a seasonal change, and mor
 | Course | Documents |
 | --- | --- |
 | Software Engineering (CSE406) | [Paper (PDF)](https://github.com/CSE-SPIRA/SPIRA/blob/main/document/main.pdf) · [LaTeX Source](https://github.com/CSE-SPIRA/SPIRA/blob/main/document/main.tex) |
-| AI & Applications (ITE351) | Paper — coming soon |
+| AI & Applications (ITE351) | [Blog (Notion)](https://app.notion.com/p/SPIRA-422896074e8480cf94e1d9de5a702ae9) |
 
 <br/>
 
