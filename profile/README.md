@@ -1,4 +1,5 @@
 # 🏠 SPIRA
+<img width="2560" height="1280" alt="image" src="https://github.com/user-attachments/assets/d0459a48-9b5c-4182-adf1-fb17ee6920a6" />
 
 **Your order arrives. Your home is already prepared.**
 
