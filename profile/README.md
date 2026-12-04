@@ -40,11 +40,11 @@ An order can point to a gathering, a trip, a new pet, a seasonal change, and mor
 
 ## 📄 Documentation
 
-*SPIRA: Proactively Preparing Smart Homes via Retrieval-Augmented Purchase Intent Inference over Synthetic Knowledge*
+*SPIRA: Preparing Smart Homes from Online Orders via Retrieval-Augmented Inference over Synthetic Purchase-Intent Knowledge*
 
 | Course | Documents |
 | --- | --- |
-| Software Engineering (CSE406) | [Paper (PDF)](https://github.com/CSE-SPIRA/SPIRA/blob/main/document/main.pdf) · [LaTeX Source](https://github.com/CSE-SPIRA/SPIRA/blob/main/document/main.tex) |
+| Software Engineering (CSE406) | [Paper (PDF)](https://github.com/CSE-SPIRA/SPIRA/blob/develop/docs/paper.pdf) · [LaTeX Source](https://github.com/CSE-SPIRA/SPIRA/blob/develop/docs/paper.tex) · [Presentation (Canva)](https://canva.link/y8hpzh4hi8buevj) |
 | AI & Applications (ITE351) | [Blog (Notion)](https://app.notion.com/p/SPIRA-422896074e8480cf94e1d9de5a702ae9) |
 
 <br/>
@@ -62,7 +62,7 @@ An order can point to a gathering, a trip, a new pet, a seasonal change, and mor
 | **Database** | Server data and knowledge base cases with embeddings | PostgreSQL + pgvector · Amazon RDS |
 | **Knowledge Base** | Synthetic purchase-intent cases, cross-labeled by three LLMs | Gemini · ChatGPT · Claude · GitHub Actions · BGE-M3 |
 | **Home Hub** | Pull the plan, wait for triggers, execute, read back, restore | e.g. LG ThinQ ON (demo: Python · FastAPI · SQLite) |
-| **Devices** | Home appliances and IoT devices (virtual simulator + a physical Tapo light) | MQTT |
+| **Devices** | 14 simulated home appliances and IoT devices (test home) | MQTT |
 
 <br/>
 
