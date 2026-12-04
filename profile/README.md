@@ -68,7 +68,7 @@ An order can point to a gathering, a trip, a new pet, a seasonal change, and mor
 
 ## 🎥 Demo Video
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=QE3YagM1HPg">
+  <a href="https://youtu.be/16O0ItL7Gxw">
     <img src="https://img.shields.io/badge/Watch%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo on YouTube">
   </a>
 </p>
